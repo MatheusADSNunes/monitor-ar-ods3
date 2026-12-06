@@ -1,0 +1,85 @@
+{
+  "data": "2026-12-06T15:45:38.846Z",
+  "broker": "wss://broker.emqx.io:8084/mqtt",
+  "topico": "ods3/ar/754363970223/",
+  "medidas": [
+    {
+      "tipo": "sensor",
+      "id": "16220299892337307487",
+      "inicio_ms": 315195.2000000477,
+      "fim_ms": 315472.8000000715,
+      "ms": 277.60000002384186,
+      "valor": 10
+    },
+    {
+      "tipo": "buzzer",
+      "id": "151793569981905531",
+      "inicio_ms": 316024.2000000477,
+      "fim_ms": 316287.5,
+      "ms": 263.2999999523163,
+      "valor": "bipe"
+    },
+    {
+      "tipo": "sensor",
+      "id": "36775995211283586470",
+      "inicio_ms": 316845.10000002384,
+      "fim_ms": 317144,
+      "ms": 298.89999997615814,
+      "valor": 10
+    },
+    {
+      "tipo": "buzzer",
+      "id": "3409602815959535055",
+      "inicio_ms": 317696.2000000477,
+      "fim_ms": 317968,
+      "ms": 271.7999999523163,
+      "valor": "bipe"
+    },
+    {
+      "tipo": "sensor",
+      "id": "40285618511975559327",
+      "inicio_ms": 318519.10000002384,
+      "fim_ms": 318794.7000000477,
+      "ms": 275.60000002384186,
+      "valor": 10
+    },
+    {
+      "tipo": "buzzer",
+      "id": "30297567561896889373",
+      "inicio_ms": 319346.3000000715,
+      "fim_ms": 319640.5,
+      "ms": 294.1999999284744,
+      "valor": "bipe"
+    },
+    {
+      "tipo": "sensor",
+      "id": "35448000221687867692",
+      "inicio_ms": 320196.2000000477,
+      "fim_ms": 320480.2000000477,
+      "ms": 284,
+      "valor": 10
+    },
+    {
+      "tipo": "buzzer",
+      "id": "23165033412055630225",
+      "inicio_ms": 321042.5,
+      "fim_ms": 321304.10000002384,
+      "ms": 261.60000002384186,
+      "valor": "bipe"
+    }
+  ],
+  "mensagens": [
+    "15:45:32.456  RX painel /leituras   10 µg/m³   alarme desligado   #07487",
+    "15:45:33.008  TX painel /comando   bipe   #05531",
+    "15:45:33.271  RX dispositivo /comando   bipe acionado   #05531",
+    "15:45:34.128  RX painel /leituras   10 µg/m³   alarme desligado   #86470",
+    "15:45:34.680  TX painel /comando   bipe   #35055",
+    "15:45:34.952  RX dispositivo /comando   bipe acionado   #35055",
+    "15:45:35.778  RX painel /leituras   10 µg/m³   alarme desligado   #59327",
+    "15:45:36.330  TX painel /comando   bipe   #89373",
+    "15:45:36.624  RX dispositivo /comando   bipe acionado   #89373",
+    "15:45:37.464  RX painel /leituras   10 µg/m³   alarme desligado   #67692",
+    "15:45:38.026  TX painel /comando   bipe   #30225",
+    "15:45:38.288  RX dispositivo /comando   bipe acionado   #30225"
+  ]
+}
